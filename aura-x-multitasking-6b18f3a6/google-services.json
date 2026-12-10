@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "732802316059",
+    "project_id": "aura-x-825ac",
+    "storage_bucket": "aura-x-825ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732802316059:android:bd42d2954f5a8c88ed05be",
+        "android_client_info": {
+          "package_name": "com.aurax2.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732802316059-vgtpfcd65am2cdkjagj8uhkacacael7a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATsL6sUvn3UVzJeYaLvqwrxPZDsmbpjOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732802316059-vgtpfcd65am2cdkjagj8uhkacacael7a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
